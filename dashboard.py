@@ -1,10 +1,12 @@
 import streamlit as st
+from src.theme import load_theme
 
 st.set_page_config(
     page_title="EduData Togo",
     page_icon="",
     layout="wide"
 )
+load_theme
 
 st.markdown("""
 <style>
