@@ -1,5 +1,4 @@
 import streamlit as st
-from src.theme import load_theme
 
 # =====================================================
 # CONFIGURATION DE LA PAGE
@@ -9,7 +8,6 @@ st.set_page_config(
     page_title="Recommandations",
     layout="wide"
 )
-load_theme()
 
 # =====================================================
 # STYLE CSS
@@ -24,27 +22,27 @@ st.markdown("""
 
 /* Carte du titre */
 .title-card{
-    background: linear-gradient(to right, #2563EB, #7C3AED);
-    padding: 35px;
-    border-radius: 25px;
+    
+    background: linear-gradient(135deg, rgba(11,77,51,0.98), rgba(8,33,22,0.95));
+    padding: 30px;
+    border-radius: 20px;
     color: white;
     text-align: center;
-    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
 }
 
 /* Cartes des recommandations */
 .reco-card{
     background: white;
-    padding: 25px;
+    padding: 20px;
     border-radius: 25px;
-    box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
-    margin-bottom: 25px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,);
+    margin-bottom: 15px;
 }
 
 /* Carte de conclusion */
 .footer-card{
     background: linear-gradient(to right, #10B981, #06B6D4);
-    padding: 30px;
+    padding: 20px;
     border-radius: 25px;
     color: white;
     box-shadow: 0px 8px 20px rgba(0,0,0,0.15);

@@ -1,12 +1,10 @@
 import streamlit as st
-from src.theme import load_theme
 
 st.set_page_config(
     page_title="EduData Togo",
     page_icon="",
     layout="wide"
 )
-load_theme
 
 st.markdown("""
 <style>
@@ -20,24 +18,20 @@ st.markdown("""
 
 .stApp {
     background:
-        radial-gradient(circle at 12% 15%, rgba(11,77,51,0.10) 0%, transparent 28%),
-        radial-gradient(circle at 88% 8%, rgba(216,164,65,0.14) 0%, transparent 26%),
-        linear-gradient(180deg, #fbfcfb 0%, #eef3ee 100%);
-    color: var(--ink);
+        
 }
 
 .block-container {
-    padding-top: 1.6rem;
     max-width: 980px;
 }
 
 .hero {
     background: linear-gradient(135deg, rgba(11,77,51,0.98), rgba(8,33,22,0.95));
     border-radius: 24px;
-    padding: 42px 28px;
+    padding: 28px;
     text-align: center;
     box-shadow: 0 22px 50px rgba(8,33,22,0.22);
-    margin-bottom: 24px;
+    margin-bottom:  10px;
     position: relative;
     overflow: hidden;
 }
@@ -49,7 +43,6 @@ st.markdown("""
     right: -40px;
     width: 220px;
     height: 220px;
-    background: radial-gradient(circle, rgba(232,185,74,0.32), transparent 70%);
     border-radius: 50%;
 }
 
@@ -57,13 +50,13 @@ st.markdown("""
     margin: 0;
     font-size: clamp(38px, 5vw, 58px);
     font-weight: 900;
-    color: #f8edd1;
+    color: white;
     position: relative;
     z-index: 1;
 }
 
 .hero .tag {
-    margin-top: 10px;
+    margin-top:;
     color: #f0d68a;
     font-size: 14px;
     font-weight: 700;

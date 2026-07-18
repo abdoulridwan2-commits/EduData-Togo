@@ -2,8 +2,6 @@ import streamlit as st
 
 st.set_page_config(
     page_title="EduData Togo",
-    page_icon="🎓",
-    layout="wide"
 )
 
 # ================= STYLE =================
@@ -20,30 +18,17 @@ st.markdown("""
     --card-bg: rgba(255, 253, 246, 0.72);
 }
 
-/* ===== Arrière-plan "mesh gradient" animé ===== */
+/* ===== Arrière ===== */
 .stApp {
-    background:
-        radial-gradient(circle at 12% 15%, rgba(11,77,51,0.35) 0%, transparent 38%),
-        radial-gradient(circle at 88% 8%, rgba(216,164,65,0.35) 0%, transparent 40%),
-        radial-gradient(circle at 75% 80%, rgba(168,64,46,0.28) 0%, transparent 42%),
-        radial-gradient(circle at 15% 85%, rgba(11,77,51,0.22) 0%, transparent 40%),
-        var(--paper);
-    background-size: 200% 200%, 200% 200%, 200% 200%, 200% 200%, auto;
-    animation: driftMesh 22s ease-in-out infinite alternate;
+    background:white;
 }
-@keyframes driftMesh {
-    0%   { background-position: 0% 0%, 100% 0%, 100% 100%, 0% 100%, 0 0; }
-    100% { background-position: 15% 10%, 85% 15%, 90% 85%, 10% 90%, 0 0; }
 }
 
 .block-container {
-    padding-top: 2rem;
     max-width: 980px;
 }
-
-/* ===== Bandeau titre en verre dépoli ===== */
 .chalk-band {
-    background: linear-gradient(135deg, rgba(11,77,51,0.92) 0%, rgba(5,38,23,0.95) 100%);
+    background: linear-gradient(135deg, rgba(11,77,51,0.98), rgba(8,33,22,0.95));
     backdrop-filter: blur(6px);
     border: 1px solid rgba(232,185,74,0.25);
     border-radius: 18px;
@@ -59,15 +44,13 @@ st.markdown("""
     position: absolute;
     top: -50%; right: -15%;
     width: 260px; height: 260px;
-    background: radial-gradient(circle, rgba(232,185,74,0.4), transparent 70%);
     border-radius: 50%;
 }
 .title {
     font-weight: 900;
     font-size: 50px;
-    background: linear-gradient(90deg, #FBF6EA, #F0D68A);
+    background:white;
     -webkit-background-clip: text;
-    background-clip: text;
     color: transparent;
     position: relative;
     z-index: 1;
@@ -204,8 +187,8 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-# ================= INDICATEURS =================
-st.markdown('<span class="section-label">📌 Aperçu rapide</span>', unsafe_allow_html=True)
+# ================= INDICATEURS ==========
+st.markdown('<span class="section-label"> Aperçu rapide</span>', unsafe_allow_html=True)
 col1, col2, col3 = st.columns(3)
 
 with col1:
