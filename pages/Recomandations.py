@@ -17,7 +17,7 @@ st.markdown("""
 <style>
 
 .stApp{
-    background: linear-gradient(135deg, #F0F9FF, #E0F2FE, #EEF2FF);
+    background: white;
 }
 
 /* Carte du titre */
@@ -253,5 +253,3 @@ Merci d'avoir exploré le tableau de bord EduData Togo !
 Projet réalisé dans le cadre du Data Challenge Education 2026.
 """)
 
-# Animation finale
-st.balloons()
